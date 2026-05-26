@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MicroInternships</string>
+    <string name="app_tagline">Micro pasantías P2P para estudiantes</string>
+
+    <!-- Welcome -->
+    <string name="welcome_title">Bienvenido a MicroInternships</string>
+    <string name="welcome_subtitle">La plataforma de micro pasantías hecha por y para estudiantes universitarios</string>
+    <string name="welcome_feature_1">Publica tareas o postúlate a otras</string>
+    <string name="welcome_feature_2">Construye tu portafolio verificable</string>
+    <string name="welcome_feature_3">Gana ingresos sin salir de tu universidad</string>
+    <string name="welcome_action_login">Iniciar sesión</string>
+    <string name="welcome_action_register">Crear cuenta nueva</string>
+
+    <!-- Login -->
+    <string name="login_title">Iniciar sesión</string>
+    <string name="login_subtitle">Continúa donde lo dejaste</string>
+    <string name="login_email">Correo institucional</string>
+    <string name="login_password">Contraseña</string>
+    <string name="login_action">Entrar</string>
+    <string name="login_no_account">¿No tienes cuenta?</string>
+    <string name="login_go_register">Regístrate</string>
+    <string name="login_error_empty">Completa todos los campos</string>
+    <string name="login_error_credentials">Correo o contraseña incorrectos</string>
+    <string name="login_show_password">Mostrar contraseña</string>
+    <string name="login_hide_password">Ocultar contraseña</string>
+
+    <!-- Register -->
+    <string name="register_title">Crear cuenta</string>
+    <string name="register_subtitle">Únete a la comunidad estudiantil</string>
+    <string name="register_name">Nombre completo</string>
+    <string name="register_email">Correo institucional</string>
+    <string name="register_university">Universidad</string>
+    <string name="register_password">Contraseña</string>
+    <string name="register_password_confirm">Confirmar contraseña</string>
+    <string name="register_action">Crear cuenta</string>
+    <string name="register_have_account">¿Ya tienes cuenta?</string>
+    <string name="register_go_login">Inicia sesión</string>
+    <string name="register_error_empty">Todos los campos son obligatorios</string>
+    <string name="register_error_password_short">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="register_error_password_mismatch">Las contraseñas no coinciden</string>
+    <string name="register_error_email_invalid">Correo no válido</string>
+    <string name="register_error_email_taken">Ese correo ya está registrado</string>
+
+    <!-- Home -->
+    <string name="home_title">MicroInternships</string>
+    <string name="home_greeting">Hola, %1$s 👋</string>
+    <string name="home_subtitle">Estas son las micro pasantías disponibles hoy</string>
+    <string name="home_empty_title">Aún no hay tareas publicadas</string>
+    <string name="home_empty_subtitle">¡Sé el primero en publicar una!</string>
+    <string name="home_filter_all">Todas</string>
+    <string name="home_add_task">Publicar tarea</string>
+    <string name="home_profile">Perfil</string>
+    <string name="home_refresh">Recargar</string>
+
+    <!-- Add Tarea -->
+    <string name="add_title">Publicar micro pasantía</string>
+    <string name="add_field_title">Título de la tarea</string>
+    <string name="add_field_title_hint">Ej: Diseño de logo para emprendimiento</string>
+    <string name="add_field_description">Descripción</string>
+    <string name="add_field_description_hint">Detalla qué necesitas, requisitos y entregables</string>
+    <string name="add_field_category">Categoría</string>
+    <string name="add_field_payment">Pago (COP)</string>
+    <string name="add_field_payment_hint">50000</string>
+    <string name="add_action_publish">Publicar</string>
+    <string name="add_action_cancel">Cancelar</string>
+    <string name="add_error_title_empty">El título es obligatorio</string>
+    <string name="add_error_description_empty">La descripción es obligatoria</string>
+    <string name="add_error_payment_invalid">Ingresa un valor de pago válido</string>
+    <string name="add_success">Tarea publicada correctamente</string>
+
+    <!-- Detail -->
+    <string name="detail_title">Detalle de la tarea</string>
+    <string name="detail_payment_label">Pago</string>
+    <string name="detail_category_label">Categoría</string>
+    <string name="detail_publisher_label">Publicado por</string>
+    <string name="detail_status_label">Estado</string>
+    <string name="detail_status_available">Disponible</string>
+    <string name="detail_status_completed">Completada</string>
+    <string name="detail_action_apply">Postularme a esta tarea</string>
+    <string name="detail_action_mark_done">Marcar como completada</string>
+    <string name="detail_action_mark_undone">Reabrir tarea</string>
+    <string name="detail_action_delete">Eliminar</string>
+    <string name="detail_applied_toast">¡Postulación enviada! El publicador será notificado.</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Mi perfil</string>
+    <string name="profile_university_label">Universidad</string>
+    <string name="profile_email_label">Correo</string>
+    <string name="profile_stats_published">Publicadas</string>
+    <string name="profile_stats_completed">Completadas</string>
+    <string name="profile_stats_earnings">Ingresos</string>
+    <string name="profile_logout">Cerrar sesión</string>
+    <string name="profile_about">Acerca de MicroInternships</string>
+    <string name="profile_version">Versión %1$s</string>
+
+    <!-- UI States -->
+    <string name="state_loading">Cargando…</string>
+    <string name="state_error_generic">Ocurrió un error. Intenta de nuevo.</string>
+    <string name="state_retry">Reintentar</string>
+
+    <!-- Categories -->
+    <string name="cat_diseno">Diseño</string>
+    <string name="cat_programacion">Programación</string>
+    <string name="cat_marketing">Marketing</string>
+    <string name="cat_redaccion">Redacción</string>
+    <string name="cat_tutoria">Tutoría</string>
+    <string name="cat_edicion">Edición</string>
+    <string name="cat_investigacion">Investigación</string>
+    <string name="cat_otro">Otro</string>
+
+    <!-- Currency / format -->
+    <string name="currency_cop">COP $%1$s</string>
+
+    <!-- Navigation -->
+    <string name="nav_back">Volver</string>
+</resources>
